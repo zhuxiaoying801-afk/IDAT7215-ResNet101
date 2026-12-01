@@ -1,2 +1,0 @@
-accuracy,precision,recall,f1,mcc,kappa,auc,study,optimizer,seed,epochs,batch_size
-1.0,1.0,1.0,1.0,1.0,1.0,1.0,study_one,adam,42,15,30
